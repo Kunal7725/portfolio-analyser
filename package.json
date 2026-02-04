@@ -1,0 +1,45 @@
+{
+  "name": "linkedin-portfolio-analyzer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-powered LinkedIn profile analyzer for career optimization",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "openai": "^4.20.0",
+    "framer-motion": "^10.16.4",
+    "recharts": "^2.10.3",
+    "lucide-react": "^0.294.0",
+    "react-hook-form": "^7.48.2",
+    "canvas-confetti": "^1.9.2",
+    "jspdf": "^2.5.1",
+    "html2canvas": "^1.4.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "eslint": "^8.55.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0"
+  },
+  "keywords": [
+    "linkedin",
+    "portfolio",
+    "analyzer",
+    "ai",
+    "career",
+    "react",
+    "vite"
+  ],
+  "author": "LinkedIn Portfolio Analyzer Team",
+  "license": "MIT"
+}
